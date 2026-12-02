@@ -32,7 +32,7 @@ We recorded expert routing on two 30B MoEs in ten languages, built placements fr
 
 ### 2 Setup
 
-**Models and text.** Qwen3-30B-A3B has 48 MoE layers with 128 experts and chooses 8 per token; Sarvam-30B has 18 MoE layers, chooses 6, and has a shared expert that we do not count. Routing was recorded in BF16. For every token at every MoE layer we recorded the experts the router chose, as per-sequence counts, without keeping the text. The text is Wikipedia in English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam and Punjabi (96 sequences of 512 tokens per language), the same 500 FLORES sentences in each language [TODO: citation: FLORES-101], and two code-mixed sets, romanised Hinglish with its English side and Tanglish. The first half of each language’s text designs a placement and the second half scores it.
+**Models and text.** Qwen3-30B-A3B has 48 MoE layers with 128 experts and chooses 8 per token; Sarvam-30B has 18 MoE layers, chooses 6, and has a shared expert that we do not count. Routing was recorded in BF16. For every token at every MoE layer we recorded the experts the router chose, as per-sequence counts, without keeping the text. The text is Wikipedia in English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam and Punjabi (96 sequences of 512 tokens per language), the same 500 FLORES sentences in each language [15], and two code-mixed sets, romanised Hinglish with its English side and Tanglish. The first half of each language’s text designs a placement and the second half scores it.
 
 **Routing divergence.** We compare languages by the Jensen-Shannon divergence between their expert distributions at each layer, in bits, averaged over layers. The floor is the same measure between two halves of one language.
 
@@ -156,6 +156,8 @@ Any claim of improvement would require repeat checks that pass, matched inputs a
 [13] Yanpeng Yu et al. Efficient MoE serving in the memory-bound regime: Balance activated experts, not tokens. arXiv preprint arXiv:2512.09277, 2025.
 
 [14] Kening Zheng et al. Unveiling language routing isolation in multilingual MoE models for interpretable subnetwork adaptation. Findings of EMNLP 2026.
+
+[15] Naman Goyal, Cynthia Gao, Vishrav Chaudhary, Peng-Jen Chen, Guillaume Wenzek, Da Ju, Sanjana Krishnan, Marc’Aurelio Ranzato, Francisco Guzmán, and Angela Fan. The FLORES-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation. Transactions of the Association for Computational Linguistics, 10:522–538, 2022. doi:10.1162/tacl_a_00474.
 
 
 
