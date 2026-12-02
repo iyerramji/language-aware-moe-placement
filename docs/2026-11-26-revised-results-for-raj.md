@@ -1,6 +1,6 @@
 # Results
 
-[Complete paper PDF with Discussion](paper/paper-draft-v2.pdf) · [Editable full draft](paper/paper-draft-v2.md)
+[Complete paper PDF with Discussion](paper/paper-draft-v3.pdf) · [Editable full draft](paper/paper-draft-v3.md)
 
 Updated 26 November 2026. This complete section supersedes the earlier paragraph and table at this link.
 
