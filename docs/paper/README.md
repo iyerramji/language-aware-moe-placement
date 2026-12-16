@@ -1,12 +1,14 @@
 # Paper drafts
 
-[Current draft — v5, 14 December 2026](paper-draft-v5.pdf) · [Editable LaTeX source and figures](paper-draft-v5-source.zip)
+[Current draft — v6, 15 December 2026](paper-draft-v6.pdf) · [Editable LaTeX source and figures](paper-draft-v6-source.zip)
 
-V5 uses the anonymous ACM two-column format. The main text occupies pages 1–4 and the references appear on page 5. Page 6 contains Appendix A (L40S cap audit) and Appendix B (H200 per-cell prefill results). The workshop's appendix policy still needs confirmation.
+V6 uses the anonymous ACM two-column format. The main text occupies pages 1–4, with the L40S cap audit in Section 3.4. Discussion precedes Limitations. Page 5 contains the references. Appendix A on page 6 reports the H200 per-cell prefill results.
 
-To rebuild, extract the source archive and run `tectonic paper-draft-v5.tex` in the extracted folder.
+To rebuild, extract the source archive and run `tectonic paper-draft-v6.tex` in the extracted folder.
 
 ## Previous drafts
+
+[V5, 14 December 2026](paper-draft-v5.pdf) · [Editable LaTeX source and figures](paper-draft-v5-source.zip)
 
 [V4, citation corrected 2 December 2026](paper-draft-v4.pdf) · [Editable text](paper-draft-v4.md)
 

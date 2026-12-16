@@ -1,6 +1,6 @@
 # Results
 
-[Complete paper PDF with Discussion](paper/paper-draft-v5.pdf) · [Editable LaTeX source and figures](paper/paper-draft-v5-source.zip)
+[Complete paper PDF with Discussion](paper/paper-draft-v6.pdf) · [Editable LaTeX source and figures](paper/paper-draft-v6-source.zip)
 
 Updated 26 November 2026. This complete section supersedes the earlier paragraph and table at this link.
 
